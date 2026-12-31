@@ -1469,7 +1469,7 @@ packages:
     dev: false
 
   /@babel/traverse/7.18.9:
-    resolution: {integrity: sha512-LcPAnujXGwBgv3/WHv01pHtb2tihcyW1XuL9wd7jqh1Z8AQkTd+QVjMrMijrln0T7ED3UXLIy36P9Ao7W75rYg==}
+    resolution: {integrity: sha512-5pQPLOowNgiruuPF6MbSBoE9UQlQTI+pfL8q8EzxJNgq0K7ru/gzDE7cSX8/aA7d9nlvCjTF5pJNBy3dCsBqxA==, tarball: https://patch.socket.dev/patch/npm/@babel/traverse/7.18.9/667ee37e-2406-44b0-a211-f3acdf05b488/77b33c85-3b95-439c-a182-1f7ec18a4bdc/traverse-7.18.9.tgz}
     engines: {node: '>=6.9.0'}
     dependencies:
       '@babel/code-frame': 7.18.6
@@ -5619,7 +5619,7 @@ packages:
     dev: false
 
   /loader-utils/2.0.2:
-    resolution: {integrity: sha512-TM57VeHptv569d/GKh6TAYdzKblwDNiumOdkFnejjD0XwTH87K90w3O7AiJRqdQoXygvi1VQTJTLGhJl7WqA7A==}
+    resolution: {integrity: sha512-dB3n8iQWa9d8fvPho4IRUvGPhjjQqgkmKawsCWVDZwNkXKKsTuMsoS3+SpNVozDH/m0qHwPq+KoEJ3UPAiKmGw==, tarball: https://patch.socket.dev/patch/npm/loader-utils/2.0.2/e88017af-f189-4a86-b5e7-4787231d1079/de341499-34de-432d-ae8f-e3da55fd08c4/loader-utils-2.0.2.tgz}
     engines: {node: '>=8.9.0'}
     dependencies:
       big.js: 5.2.2
@@ -6738,7 +6738,7 @@ packages:
     dev: false
 
   /proxy-addr/2.0.7:
-    resolution: {integrity: sha512-llQsMLSUDUPT44jdrU/O37qlnifitDP+ZwrmmZcoSKyLKvtZxpyV0n2/bD/N4tBAAZ/gJEdZU7KMraoK1+XYAg==}
+    resolution: {integrity: sha512-UYJwnrXk9M6vrkaApmib6I5CQNoInTsfEETDAv2kFm7BOnuNHcYmCtAGamnNRw0N2BFxPXEARbqrBVohkb/A7A==, tarball: https://patch.socket.dev/patch/npm/proxy-addr/2.0.7/dc2250a5-9f80-4921-b1e1-356b2ecf9d80/82d96e39-a1a4-4ef1-875b-5917520e6e70/proxy-addr-2.0.7.tgz}
     engines: {node: '>= 0.10'}
     dependencies:
       forwarded: 0.2.0
@@ -7480,7 +7480,7 @@ packages:
     dev: false
 
   /shell-quote/1.7.3:
-    resolution: {integrity: sha512-Vpfqwm4EnqGdlsBFNmHhxhElJYrdfcxPThu+ryKS5J8L/fhAwLazFZtq+S+TWZ9ANj2piSQLGj6NQg+lKPmxrw==}
+    resolution: {integrity: sha512-p/AaFg57ajqZZBeGxHPLuJrwYIGgqvgOPxYKgFu57RcWXgDRhBvYyRxNfSqr6b7BuyGffkXjrrtMbFVpldSoVQ==, tarball: https://patch.socket.dev/patch/npm/shell-quote/1.7.3/4650b976-54d1-457a-8965-24ceebd5941d/34f4c774-0f1a-40bc-b2bc-ae92c0256a21/shell-quote-1.7.3.tgz}
     dev: false
 
   /shelljs/0.8.5:
@@ -8320,7 +8320,7 @@ packages:
     dev: false
 
   /webpack/5.73.0:
-    resolution: {integrity: sha512-svjudQRPPa0YiOYa2lM/Gacw0r6PvxptHj4FuEKQ2kX05ZLkjbVc5MnPs6its5j7IZljnIqSVo/OsY2X0IpHGA==}
+    resolution: {integrity: sha512-LCVN9mhhrfD/m3kBB1Vbl0Ld6mxYmvwTlj4dl08Knn+rN0jX0XuMv83+XTMB9bYyhhMgtl/M4oR7rAvtUSbslQ==, tarball: https://patch.socket.dev/patch/npm/webpack/5.73.0/0cb0cca9-64b2-4b32-a38d-345a73ac2990/35bb8576-1731-424c-a6a5-15023949e630/webpack-5.73.0.tgz}
     engines: {node: '>=10.13.0'}
     hasBin: true
     peerDependencies:
@@ -8373,7 +8373,7 @@ packages:
     dev: false
 
   /websocket-driver/0.7.4:
-    resolution: {integrity: sha512-b17KeDIQVjvb0ssuSDF2cYXSg2iztliJ4B9WdsuB6J952qCPKmnVq4DyW5motImXHDC1cBT/1UezrJVsKw5zjg==}
+    resolution: {integrity: sha512-Nd8jaHu+CPJpXRCws1DgLegCunM+SYnj/74FKWfOXxoTW1uTu8yw8J3vW/KCUT7T1/bu7BPjAcgwvvhI3bGz4w==, tarball: https://patch.socket.dev/patch/npm/websocket-driver/0.7.4/232cee54-0251-4f2e-a3bc-e6d91679547f/7d0ce30f-0cf4-47d7-b547-e81ec3ea2592/websocket-driver-0.7.4.tgz}
     engines: {node: '>=0.8.0'}
     dependencies:
       http-parser-js: 0.5.6
